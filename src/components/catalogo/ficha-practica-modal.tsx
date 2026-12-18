@@ -62,8 +62,8 @@ export function FichaPracticaModal({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[92vh] w-full max-w-[calc(100%-1.5rem)] overflow-hidden p-0 sm:max-w-4xl">
-        <ScrollArea className="max-h-[92vh]">
+      <DialogContent className="inset-0 top-0 left-0 h-[100dvh] max-h-[100dvh] w-screen max-w-none translate-x-0 translate-y-0 overflow-hidden rounded-none border-0 p-0 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:h-auto sm:max-h-[92vh] sm:w-full sm:max-w-4xl sm:-translate-x-1/2 sm:-translate-y-1/2 sm:rounded-2xl">
+        <ScrollArea className="h-[100dvh] sm:h-auto sm:max-h-[92vh]">
           <div className="p-5 sm:p-7">
             <DialogHeader className="pr-8">
               <div className="flex flex-wrap items-center gap-2">
